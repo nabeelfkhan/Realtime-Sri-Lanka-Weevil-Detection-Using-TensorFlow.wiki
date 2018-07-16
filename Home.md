@@ -1,4 +1,4 @@
-Welcome to the Realtime-Sri-Lanka-Weevil-Detection-Using-TensorFlow wiki!
+Welcome to the Realtime Sri Lanka Weevil Detection Using TensorFlow wiki!
 
 
 > The Sri Lankan weevil was first detected in 2000. By May, 2006 it was found in 12 counties in Florida. Michael Thomas of the Florida Division of Plant Industry has obtained data from field agents identifying this weevil in an additional 13 counties since May of 2006. It has not been determined how the Sri Lankan weevil arrived in south Florida.
