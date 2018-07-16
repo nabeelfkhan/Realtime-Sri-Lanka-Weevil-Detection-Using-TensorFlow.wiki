@@ -20,9 +20,10 @@ Proposal: Using object recognition running on a mobile device to spot these hard
 http://entnemdept.ufl.edu/creatures/orn/sri_lankan_weevil.htm
 
 ## Example of Damage to Leaves
+Can you spot the Weevil?
+
 ![](https://github.com/nabeelfkhan/Realtime-Sri-Lanka-Weevil-Detection-Using-TensorFlow/blob/master/images/IMG_0248.png?raw=true)
 
-Can you spot the Weevil?
 
 ## Object Detection
 ![](https://github.com/nabeelfkhan/Realtime-Sri-Lanka-Weevil-Detection-Using-TensorFlow/blob/master/Detection%20Example.JPG?raw=true)
