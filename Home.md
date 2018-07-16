@@ -1,9 +1,5 @@
 Welcome to the Realtime-Sri-Lanka-Weevil-Detection-Using-TensorFlow wiki!
 
-![](https://github.com/nabeelfkhan/Realtime-Sri-Lanka-Weevil-Detection-Using-TensorFlow/blob/master/Detection%20Example.JPG?raw=true)
-
-![](https://raw.githubusercontent.com/nabeelfkhan/Realtime-Sri-Lanka-Weevil-Detection-Using-TensorFlow/master/Total%20Loss%20vs%20Time.JPG)
-
 
 > The Sri Lankan weevil was first detected in 2000. By May, 2006 it was found in 12 counties in Florida. Michael Thomas of the Florida Division of Plant Industry has obtained data from field agents identifying this weevil in an additional 13 counties since May of 2006. It has not been determined how the Sri Lankan weevil arrived in south Florida.
 
@@ -18,3 +14,7 @@ Welcome to the Realtime-Sri-Lanka-Weevil-Detection-Using-TensorFlow wiki!
 > Adult weevils can be removed from plants by vigorously shaking a branch over an open, inverted umbrella. The collected weevils can then be dumped into a container of soapy water.
 
 http://entnemdept.ufl.edu/creatures/orn/sri_lankan_weevil.htm
+![](https://github.com/nabeelfkhan/Realtime-Sri-Lanka-Weevil-Detection-Using-TensorFlow/blob/master/Detection%20Example.JPG?raw=true)
+
+![](https://raw.githubusercontent.com/nabeelfkhan/Realtime-Sri-Lanka-Weevil-Detection-Using-TensorFlow/master/Total%20Loss%20vs%20Time.JPG)
+
