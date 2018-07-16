@@ -25,7 +25,7 @@ http://entnemdept.ufl.edu/creatures/orn/sri_lankan_weevil.htm
 ## Object Detection
 ![](https://github.com/nabeelfkhan/Realtime-Sri-Lanka-Weevil-Detection-Using-TensorFlow/blob/master/Detection%20Example.JPG?raw=true)
 
-## Total Loss vs Time during training
+## Total Loss vs Time During Training
 ![](https://raw.githubusercontent.com/nabeelfkhan/Realtime-Sri-Lanka-Weevil-Detection-Using-TensorFlow/master/Total%20Loss%20vs%20Time.JPG)
 
 The total loss hovers just above 1 because I only used a fraction of the sample set for training this model. Using all images provided in the repository should result in much better performance. 
