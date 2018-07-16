@@ -34,3 +34,8 @@ I used LabelImg to annotate the images, converted the xml files to csv, then cre
 
 I did not include checkpoints after step 1844 because the loss started to increase due to the limited sample set.
 
+
+To do:
+-Port model to Android and test on mobile device
+-Retrain model using full image set
+
