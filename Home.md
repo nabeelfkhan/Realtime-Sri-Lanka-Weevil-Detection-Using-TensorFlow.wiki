@@ -36,6 +36,6 @@ I did not include checkpoints after step 1844 because the loss started to increa
 
 
 To do:
--Port model to Android and test on mobile device
--Retrain model using full image set
+* Port model to Android and test on mobile device
+* Retrain model using full image set
 
