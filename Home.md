@@ -1,6 +1,6 @@
 Welcome to the Realtime Sri Lanka Weevil Detection Using TensorFlow wiki!
 
-The Sri Lanka Weevil has caused extensive damage to our citrus trees at home. Pesticides have provided marginal improvements, but has not been able to control the pest. 
+The Sri Lanka Weevil has caused extensive damage to our citrus trees at home. Pesticides have provided marginal improvements, but they have not been able to control the pest. 
 
 Proposal: Using object recognition running on a mobile device to spot these hard to find pests on dense trees or bushes, then using a vacuum or electric fly swatter to neutralize the pests.
 
