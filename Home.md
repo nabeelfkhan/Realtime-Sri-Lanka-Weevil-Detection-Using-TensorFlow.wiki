@@ -1,5 +1,9 @@
 Welcome to the Realtime Sri Lanka Weevil Detection Using TensorFlow wiki!
 
+The Sri Lanka Weevil has caused extensive damage to our citrus trees at home. Pesticides have provided marginal improvements, but has not been able to control the pest. 
+
+Proposal: Using object recognition running on a mobile device to spot these hard to find pests on dense trees or bushes, then using a vacuum or electric fly swatter to neutralize the pests.
+
 
 > The Sri Lankan weevil was first detected in 2000. By May, 2006 it was found in 12 counties in Florida. Michael Thomas of the Florida Division of Plant Industry has obtained data from field agents identifying this weevil in an additional 13 counties since May of 2006. It has not been determined how the Sri Lankan weevil arrived in south Florida.
 
@@ -17,4 +21,10 @@ http://entnemdept.ufl.edu/creatures/orn/sri_lankan_weevil.htm
 ![](https://github.com/nabeelfkhan/Realtime-Sri-Lanka-Weevil-Detection-Using-TensorFlow/blob/master/Detection%20Example.JPG?raw=true)
 
 ![](https://raw.githubusercontent.com/nabeelfkhan/Realtime-Sri-Lanka-Weevil-Detection-Using-TensorFlow/master/Total%20Loss%20vs%20Time.JPG)
+
+The total loss hovers just above 1 because I only used a fraction of the sample set for training this model. Using all images provided in the repository should result in much better performance. 
+
+I used LabelImg to annotate the images, converted the xml files to csv, then created the tf record files to train the model.
+
+I did not include checkpoints after step 1844 because the loss started to increase due to the limited sample set.
 
