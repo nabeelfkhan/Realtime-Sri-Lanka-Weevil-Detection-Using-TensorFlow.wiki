@@ -21,6 +21,7 @@ http://entnemdept.ufl.edu/creatures/orn/sri_lankan_weevil.htm
 
 ## Example of Damage to Leaves
 ![](https://github.com/nabeelfkhan/Realtime-Sri-Lanka-Weevil-Detection-Using-TensorFlow/blob/master/images/IMG_0248.png?raw=true)
+
 Can you spot the Weevil?
 
 ## Object Detection
