@@ -18,8 +18,14 @@ Proposal: Using object recognition running on a mobile device to spot these hard
 > Adult weevils can be removed from plants by vigorously shaking a branch over an open, inverted umbrella. The collected weevils can then be dumped into a container of soapy water.
 
 http://entnemdept.ufl.edu/creatures/orn/sri_lankan_weevil.htm
+
+## Example of Damage to Leaves
+![](https://github.com/nabeelfkhan/Realtime-Sri-Lanka-Weevil-Detection-Using-TensorFlow/blob/master/images/IMG_0248.png?raw=true)
+
+## Object Detection
 ![](https://github.com/nabeelfkhan/Realtime-Sri-Lanka-Weevil-Detection-Using-TensorFlow/blob/master/Detection%20Example.JPG?raw=true)
 
+## Total Loss vs Time during training
 ![](https://raw.githubusercontent.com/nabeelfkhan/Realtime-Sri-Lanka-Weevil-Detection-Using-TensorFlow/master/Total%20Loss%20vs%20Time.JPG)
 
 The total loss hovers just above 1 because I only used a fraction of the sample set for training this model. Using all images provided in the repository should result in much better performance. 
